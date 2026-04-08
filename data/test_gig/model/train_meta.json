@@ -1,0 +1,5 @@
+{
+  "backend": "torch",
+  "steps": 10000,
+  "aabb_scale": 1
+}

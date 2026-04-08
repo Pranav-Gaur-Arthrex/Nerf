@@ -13,12 +13,6 @@ nerf.venv/
 venv/
 env/
 
-# Data (large files — captured images, models, renders)
-data/*/images/
-data/*/model/
-data/*/reconstruction/
-data/*/renders/
-
 # Compiled extensions
 *.so
 *.dll
