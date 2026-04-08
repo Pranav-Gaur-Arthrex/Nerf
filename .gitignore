@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
+nerf.venv/
+.venv/
+venv/
+env/
+
+# Data (large files — captured images, models, renders)
+data/*/images/
+data/*/model/
+data/*/reconstruction/
+data/*/renders/
+
+# Compiled extensions
+*.so
+*.dll
+*.pyd
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
